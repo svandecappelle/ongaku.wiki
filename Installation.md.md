@@ -12,17 +12,28 @@
 * Install project dependencies
    * Redis: 
       * Ubuntu / Debian
+
         ``` sudo apt-get install redis ```
+
       * RedHat / CentOs / 
+
         ``` yum install redis ```
+
       * Archlinux
+
         ``` pacman -S redis ```
+
       * Unix FreeBSD
+
         ``` cd /usr/ports/databases/redis/ && make install clean ```
+
       * Windows:
+
         ``` Not supported yet ```
+
       * Others:
         Follow instruction on redis page: [here](http://redis.io/download)
+
 * Choose one of this dependencies:
   * ffmpeg (recommended)
   * libgroove (Not compatible with nodejs >= 4)

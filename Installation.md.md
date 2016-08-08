@@ -1,0 +1,29 @@
+* Install nodejs
+
+| version | Note |
+| ------- | ---- |
+| > 4.0 | work well (do not install, libgroove as a dependency, this is an optional dependency and it doesn't compatible with node >= 4) |
+
+
+* Clone the project
+
+   ``` git clone git@github.com:svandecappelle/ongaku.git ```
+
+* Install project dependencies
+   * Redis: 
+      * Ubuntu / Debian
+        ``` sudo apt-get install redis ```
+      * RedHat / CentOs / 
+        ``` yum install redis ```
+      * Archlinux
+        ``` pacman -S redis ```
+      * Unix FreeBSD
+        ``` cd /usr/ports/databases/redis/ && make install clean ```
+      * Windows:
+        ``` Not supported yet ```
+      * Others:
+        Follow instruction on redis page: [here](http://redis.io/download)
+* Choose one of this dependencies:
+  * ffmpeg (recommended)
+  * libgroove (Not compatible with nodejs >= 4)
+* Run: npm install

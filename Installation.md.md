@@ -28,8 +28,7 @@
         ``` cd /usr/ports/databases/redis/ && make install clean ```
 
       * Windows:
-
-        ``` Not supported yet ```
+        Install redis windows ports downloadable from [https://github.com/MSOpenTech/redis/releases](https://github.com/MSOpenTech/redis/releases)
 
       * Others:
         Follow instruction on redis page: [here](http://redis.io/download)

@@ -33,7 +33,7 @@
       * Others:
         Follow instruction on redis page: [here](http://redis.io/download)
 
-* Choose one of this dependencies:
+* Choose one of this dependencies if some library elements are non streamable (streamable are mp3/wav/ogg formats):
   * ffmpeg (recommended)
   * libgroove (Not compatible with nodejs >= 4)
 * Run: npm install

@@ -37,3 +37,5 @@
   * ffmpeg (recommended)
   * libgroove (Not compatible with nodejs >= 4)
 * Run: npm install
+
+Note: if you want to use waveforms themes on visualizations you need to install ffmpeg first
